@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jogo-da-forca"
+version = "1.0.0"
+description = "Jogo da forca no terminal em Python (filmes, animais, profissões e frutas)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+jogo-da-forca = "jogo_da_forca:main"
+
+[tool.setuptools]
+py-modules = ["jogo_da_forca"]

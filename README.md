@@ -1,5 +1,7 @@
 # Jogo da Forca — Filmes 🎬
 
+[![testes](https://github.com/ARGENTUM21/Jogo_da_forca.py/actions/workflows/testes.yml/badge.svg)](https://github.com/ARGENTUM21/Jogo_da_forca.py/actions/workflows/testes.yml)
+
 Jogo da forca no terminal, em Python puro (sem dependências). Começou em
 2022 como um exercício com 3 filmes; agora está completo: 25 filmes,
 outras categorias, desenho da forca, placar e jogar de novo.
